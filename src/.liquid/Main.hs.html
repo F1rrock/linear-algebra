@@ -1,0 +1,24 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+<title>src/Main.hs</title>
+</head>
+<head>
+<link type='text/css' rel='stylesheet' href='syntax.css' />
+</head>
+
+<body>
+<hr>
+Put mouse over identifiers to see inferred types
+<pre><span class=hs-linenum>1: </span><a class=annot href="#"><span class=annottext>GHC.Types.Module</span><span class='hs-keyword'>module</span></a> <span class='hs-conid'>Main</span> <span class='hs-layout'>(</span><span class='hs-varid'>main</span><span class='hs-layout'>)</span> <span class='hs-keyword'>where</span>
+<span class=hs-linenum>2: </span>
+<span class=hs-linenum>3: </span><span class='hs-keyword'>import</span> <span class='hs-conid'>Syntax.Listing</span> <span class='hs-layout'>(</span><span class='hs-conid'>Listing</span><span class='hs-layout'>,</span> <span class='hs-varid'>with</span><span class='hs-layout'>,</span> <span class='hs-varid'>also</span><span class='hs-layout'>)</span>
+<span class=hs-linenum>4: </span>
+<span class=hs-linenum>5: </span><span class='hs-definition'>symbols</span> <span class='hs-keyglyph'>::</span> <span class='hs-conid'>Listing</span> <span class='hs-conid'>String</span>
+<span class=hs-linenum>6: </span><a class=annot href="#"><span class=annottext>(Syntax.Listing.Listing [GHC.Types.Char])</span><span class='hs-definition'>symbols</span></a> <span class='hs-keyglyph'>=</span> <a class=annot href="#"><span class=annottext>[GHC.Types.Char]</span><span class='hs-str'>"a"</span></a> <span class='hs-varop'>`with`</span> <a class=annot href="#"><span class=annottext>[GHC.Types.Char]</span><span class='hs-str'>"b"</span></a> <span class='hs-varop'>`also`</span> <a class=annot href="#"><span class=annottext>[GHC.Types.Char]</span><span class='hs-str'>"c"</span></a> <span class='hs-varop'>`also`</span> <a class=annot href="#"><span class=annottext>[GHC.Types.Char]</span><span class='hs-str'>"d"</span></a>
+<span class=hs-linenum>7: </span>
+<span class=hs-linenum>8: </span><span class='hs-definition'>main</span> <span class='hs-keyglyph'>::</span> <span class='hs-conid'>IO</span> <span class='hs-conid'>()</span>
+<span class=hs-linenum>9: </span><a class=annot href="#"><span class=annottext>(GHC.Types.IO ())</span><span class='hs-definition'>main</span></a> <span class='hs-keyglyph'>=</span> <span class='hs-varid'>print</span> <a class=annot href="#"><span class=annottext>(Syntax.Listing.Listing [GHC.Types.Char])</span><span class='hs-layout'>(</span></a><span class='hs-varid'>fmap</span> <a class=annot href="#"><span class=annottext>v_B2:[GHC.Types.Char] -&gt; {v : [GHC.Types.Char] | len v == len v_B2 + len v_B3}</span><span class='hs-layout'>(</span></a><a class=annot href="#"><span class=annottext>x1:[GHC.Types.Char] -&gt; x2:[GHC.Types.Char] -&gt; {v : [GHC.Types.Char] | len v == len x1 + len x2}</span><span class='hs-varop'>++</span></a> <a class=annot href="#"><span class=annottext>{v : GHC.Prim.Addr# | v == "1"}</span><span class='hs-str'>"1"</span></a><span class='hs-layout'>)</span> <a class=annot href="#"><span class=annottext>{v : (Syntax.Listing.Listing [GHC.Types.Char]) | v == symbols}</span><span class='hs-varid'>symbols</span></a><span class='hs-layout'>)</span>
+</pre>
+</body>
+</html>

@@ -1,0 +1,20 @@
+/Users/kurtamrtovemil/code/haskell/linear-algebra/CHANGELOG.md:
+  hash: c08248c3bcdcc47066103f2aa8df254c792b9872528abe82cf407eef2121bc62
+/Users/kurtamrtovemil/code/haskell/linear-algebra/README.md:
+  hash: e3d9028e7d9b51ee1af100e0d5a23638695624d15b9bd2424c151fc602a7b25f
+/Users/kurtamrtovemil/code/haskell/linear-algebra/linear-algebra.cabal:
+  hash: cb6504b8c755fe2fc56e929f9c8e6ded9df569c6594094276201de069cfbea8b
+/Users/kurtamrtovemil/code/haskell/linear-algebra/src/Algebra/FactorSet.hs:
+  hash: 06e78c59a07180fa19d6263eae0cd331028aaecd6a2e70b1667cd4047df54489
+/Users/kurtamrtovemil/code/haskell/linear-algebra/src/Algebra/Lawful.hs:
+  hash: 9a1bf563fd6e41bbd111a7f19c03be5774e3b2d38da4c77e23131bba3bcf8f9a
+/Users/kurtamrtovemil/code/haskell/linear-algebra/src/Algebra/Relation.hs:
+  hash: 3d9e8f091da860fc72f7a7ab02a0a8178f242cbcaa5ffdb92d47b75bf5371ce0
+/Users/kurtamrtovemil/code/haskell/linear-algebra/src/Logic/Boolean.hs:
+  hash: afd971184d337aa41431db284bd99f5fe551f967ee0c0cffc5345e0cb8ab8506
+/Users/kurtamrtovemil/code/haskell/linear-algebra/src/Logic/ForAll.hs:
+  hash: ce3445995829e5e06e9f0c408f576eb7d12e5d2810483eeb224d722e06eb49ee
+/Users/kurtamrtovemil/code/haskell/linear-algebra/src/Main.hs:
+  hash: 74d26573c16836892716403eb274c8656f96530b89ea9cd5eb189a0c685dd91c
+/Users/kurtamrtovemil/code/haskell/linear-algebra/src/Syntax/Listing.hs:
+  hash: cd8399a97feed46dee948f93e7a55a51e34a6e7aadf08dbfad2d9613e9e0988c

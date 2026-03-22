@@ -1,0 +1,35 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+<title>src/Syntax/Listing.hs</title>
+</head>
+<head>
+<link type='text/css' rel='stylesheet' href='syntax.css' />
+</head>
+
+<body>
+<hr>
+Put mouse over identifiers to see inferred types
+<pre><span class=hs-linenum> 1: </span><a class=annot href="#"><span class=annottext>{VV##1010 : GHC.Types.Module | $k_##1011}</span><span class='hs-keyword'>module</span></a> <span class='hs-conid'>Syntax.Listing</span> <span class='hs-layout'>(</span><span class='hs-conid'>Listing</span><span class='hs-layout'>,</span> <span class='hs-varid'>only</span><span class='hs-layout'>,</span> <span class='hs-varid'>with</span><span class='hs-layout'>,</span> <span class='hs-varid'>also</span><span class='hs-layout'>)</span> <span class='hs-keyword'>where</span>
+<span class=hs-linenum> 2: </span>
+<span class=hs-linenum> 3: </span><span class='hs-keyword'>data</span> <span class='hs-conid'>Listing</span> <span class='hs-varid'>a</span> <span class='hs-keyglyph'>=</span> <span class='hs-conid'>Only</span> <span class='hs-varid'>a</span> <span class='hs-keyglyph'>|</span> <span class='hs-conid'>Of</span> <span class='hs-layout'>(</span><span class='hs-conid'>Listing</span> <span class='hs-varid'>a</span><span class='hs-layout'>)</span> <span class='hs-varid'>a</span> <span class='hs-keyword'>deriving</span> <span class='hs-conid'>Show</span>
+<span class=hs-linenum> 4: </span>
+<span class=hs-linenum> 5: </span><span class='hs-definition'>only</span> <span class='hs-keyglyph'>::</span> <span class='hs-varid'>a</span> <span class='hs-keyglyph'>-&gt;</span> <span class='hs-conid'>Listing</span> <span class='hs-varid'>a</span>
+<span class=hs-linenum> 6: </span><a class=annot href="#"><span class=annottext>forall a . lq_tmp$x##946:a -&gt; (Syntax.Listing.Listing a)</span><span class='hs-definition'>only</span></a> <span class='hs-keyglyph'>=</span> <span class='hs-conid'>Only</span>
+<span class=hs-linenum> 7: </span>
+<span class=hs-linenum> 8: </span><span class='hs-keyword'>infix</span> <span class='hs-num'>5</span> <span class='hs-varop'>`with`</span>
+<span class=hs-linenum> 9: </span><span class='hs-definition'>with</span> <span class='hs-keyglyph'>::</span> <span class='hs-varid'>a</span> <span class='hs-keyglyph'>-&gt;</span> <span class='hs-varid'>a</span> <span class='hs-keyglyph'>-&gt;</span> <span class='hs-conid'>Listing</span> <span class='hs-varid'>a</span>
+<span class=hs-linenum>10: </span><a class=annot href="#"><span class=annottext>forall a .
+lq_tmp$x##958:a -&gt; lq_tmp$x##959:a -&gt; (Syntax.Listing.Listing a)</span><span class='hs-definition'>with</span></a> <a class=annot href="#"><span class=annottext>a</span><span class='hs-varid'>x</span></a> <span class='hs-keyglyph'>=</span> <span class='hs-conid'>Of</span> <a class=annot href="#"><span class=annottext>(Syntax.Listing.Listing {lq_tmp$x##968 : a | $k_##967[VV##966:=lq_tmp$x##968][lq_tmp$x##965:=x##aKM]})</span><span class='hs-layout'>(</span></a><span class='hs-conid'>Only</span> <a class=annot href="#"><span class=annottext>{lq_tmp$x##969 : a | lq_tmp$x##969 == x##aKM}</span><span class='hs-varid'>x</span></a><span class='hs-layout'>)</span>
+<span class=hs-linenum>11: </span>
+<span class=hs-linenum>12: </span><span class='hs-keyword'>infixl</span> <span class='hs-num'>4</span> <span class='hs-varop'>`also`</span>
+<span class=hs-linenum>13: </span><span class='hs-definition'>also</span> <span class='hs-keyglyph'>::</span> <span class='hs-conid'>Listing</span> <span class='hs-varid'>a</span> <span class='hs-keyglyph'>-&gt;</span> <span class='hs-varid'>a</span> <span class='hs-keyglyph'>-&gt;</span> <span class='hs-conid'>Listing</span> <span class='hs-varid'>a</span>
+<span class=hs-linenum>14: </span><a class=annot href="#"><span class=annottext>forall a .
+lq_tmp$x##989:(Syntax.Listing.Listing a) -&gt; lq_tmp$x##990:a -&gt; (Syntax.Listing.Listing a)</span><span class='hs-definition'>also</span></a> <span class='hs-keyglyph'>=</span> <span class='hs-conid'>Of</span>
+<span class=hs-linenum>15: </span>
+<span class=hs-linenum>16: </span><span class='hs-keyword'>instance</span> <span class='hs-conid'>Functor</span> <span class='hs-conid'>Listing</span> <span class='hs-keyword'>where</span>
+<span class=hs-linenum>17: </span>    <span class='hs-varid'>fmap</span> <span class='hs-varid'>f</span> <span class='hs-layout'>(</span><span class='hs-conid'>Only</span> <span class='hs-varid'>x</span><span class='hs-layout'>)</span> <span class='hs-keyglyph'>=</span> <span class='hs-conid'>Only</span> <span class='hs-layout'>(</span><span class='hs-varid'>f</span> <span class='hs-varid'>x</span><span class='hs-layout'>)</span>
+<span class=hs-linenum>18: </span>    <span class='hs-varid'>fmap</span> <span class='hs-varid'>f</span> <span class='hs-layout'>(</span><span class='hs-conid'>Of</span> <span class='hs-varid'>xs</span> <span class='hs-varid'>x</span><span class='hs-layout'>)</span> <span class='hs-keyglyph'>=</span> <span class='hs-conid'>Of</span> <span class='hs-layout'>(</span><span class='hs-varid'>fmap</span> <span class='hs-varid'>f</span> <span class='hs-varid'>xs</span><span class='hs-layout'>)</span> <span class='hs-layout'>(</span><span class='hs-varid'>f</span> <span class='hs-varid'>x</span><span class='hs-layout'>)</span>
+</pre>
+</body>
+</html>

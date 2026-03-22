@@ -1,0 +1,7 @@
+1:1-1:1::Syntax.Listing.$trModule :: "GHC.Types.Module"
+6:1-6:5::Syntax.Listing.only :: "forall a . a -> (Syntax.Listing.Listing a)"
+10:1-10:5::Syntax.Listing.with :: "forall a . a -> a -> (Syntax.Listing.Listing a)"
+10:6-10:7::x :: "a"
+10:13-10:21::_ :: "(Syntax.Listing.Listing a)"
+10:19-10:20::x :: "{VV : a | VV == x##aKM}"
+14:1-14:5::Syntax.Listing.also :: "forall a .\n(Syntax.Listing.Listing a) -> a -> (Syntax.Listing.Listing a)"
